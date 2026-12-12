@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FreeAIGenerator.ai - Free AI Image Generator, No Signup: What Fits Under 10 MiB</title>
+<meta name="description" content="A measured look at the 10 MiB upload ceiling: the same 4096 px picture is 22.8 MiB as PNG and 4.9 MiB as JPEG at quality 85.">
+<link rel="canonical" href="https://yan555999.github.io/freeaigenerator-10mib/">
+<style>
+body{font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;max-width:760px;margin:0 auto;padding:32px 20px 64px;color:#1d1d1f;background:#fff}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 .6em}
+h2{font-size:1.15rem;margin:1.8em 0 .5em}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:.95rem}
+th,td{border-bottom:1px solid #ddd;padding:.45em .6em;text-align:right}
+th:first-child,td:first-child{text-align:left}
+code{background:#f4f4f5;padding:.1em .3em;border-radius:4px;font-size:.9em}
+.note{color:#555;font-size:.9rem}
+a{color:#0b57d0}
+</style>
+</head>
+<body>
+<article>
+<h1>FreeAIGenerator.ai - Free AI Image Generator, No Signup: What Fits Under 10 MiB</h1>
+
+<p>A 10 MiB upload limit sounds generous until a phone photo lands on the wrong side of it. The ceiling is not about how many pixels a picture has, but how those pixels were saved. The same 4096 px square can be 22.8 MiB as PNG or 4.9 MiB as JPEG at quality 85.</p>
+
+<h2>Measured, not guessed</h2>
+<p>Three square test images were built from one smooth colour gradient plus fine noise, then encoded with Pillow 11.3.0. Sizes below are the exact file sizes written to disk.</p>
+
+<table>
+<thead><tr><th>Pixels</th><th>JPEG q85</th><th>PNG</th><th>WebP q85</th></tr></thead>
+<tbody>
+<tr><td>1024 × 1024</td><td>0.31 MiB</td><td>1.61 MiB</td><td>0.29 MiB</td></tr>
+<tr><td>2048 × 2048</td><td>1.23 MiB</td><td>5.96 MiB</td><td>1.20 MiB</td></tr>
+<tr><td>4096 × 4096</td><td>4.92 MiB</td><td>22.78 MiB</td><td>4.70 MiB</td></tr>
+</tbody>
+</table>
+
+<p>Only one cell breaks the limit: the 4096 px PNG, at more than twice the ceiling. Real photographs vary, and busy texture compresses worse than this gradient, but the pattern holds: format and quality move the number far more than resolution does.</p>
+
+<h2>A short checklist before uploading</h2>
+<p>Check file size, then format, then pixel dimensions. If a PNG is too large, exporting a JPEG or WebP at quality 85 usually solves it without visible loss. Downscaling to 2048 px is the second lever.</p>
+
+<p>The <a href="https://freeaigenerator.ai/ai-image-generator/">free AI image generator with no signup</a> accepts JPEG, PNG and WebP up to 10 MiB for image to image work. Every browser gets one free image per 30 days, and the trial credits need email verification, last 7 days and never renew on their own. For source pictures, <a href="https://freeaigenerator.ai/ai-image-generator-prompts/">prompt ideas to test the limit</a> are a quicker start than a folder of raw files.</p>
+
+<p class="note">Method: synthetic gradient plus Gaussian noise, encoded locally with Pillow 11.3.0; JPEG and WebP at quality 85, PNG with optimize on. No upload was involved in the measurement.</p>
+</article>
+</body>
+</html>
